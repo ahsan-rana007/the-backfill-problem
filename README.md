@@ -26,3 +26,7 @@ Muhammad Ahsan Tariq — Paris-based MBA student at IPLME with a BSc in Computer
 
 - GitHub: https://github.com/ahsan-rana007
 - Portfolio: https://ahsan-rana007.github.io/Portfolio/
+
+## License
+
+MIT — see [LICENSE](LICENSE).
